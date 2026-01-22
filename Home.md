@@ -50,3 +50,4 @@
 * 📋 [Задачи (GitHub Projects)](https://github.com/orgs/beer-boys/projects/1)
 * 🏗 [Приложение](https://calendar.dws-dev.ru/)
 * 📄 [API Specs (OpenAPI)](http://158.160.200.65:8080/api/swagger-ui/index.html)
+* 📍 [User Story Map](https://unidraw.io/app/board/e60eaef56d8604709741)
